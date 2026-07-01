@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow - Freelancer Productivity Tool</title>
+    <link rel="stylesheet" href="styl.css">
+</head>
+<body>
+
+    <!-- Header Section -->
+    <header>
+        <h1>FocusFlow 🚀</h1>
+        <button id="theme-toggle">Toggle Dark Mode</button>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <h2>Work Smarter, Not Harder.</h2>
+        <p>Optimize your freelance workflow with our built-in Pomodoro timer and interactive pricing calculator.</p>
+
+        <!-- Timer Section Placeholder -->
+        <div class="timer-box">
+            <h3>⏱️ Pomodoro Timer</h3>
+            <span id="timer-display">25:00</span>
+            <br><br>
+            <button id="start-btn">Start</button>
+            <button id="pause-btn">Pause</button>
+        </div>
+        <!-- Pricing Calculator Section -->
+        <div class="calculator-box">
+            <h3>💰 Dynamic Project Calculator</h3>
+            <p style="font-size: 14px; margin-bottom: 15px;">Adjust hours to calculate project cost ($20/hour)</p>
+            
+            <div class="slider-container">
+                <input type="range" id="hours-slider" min="1" max="100" value="10">
+                <p>Estimated Hours: <span id="hours-display">10</span> hrs</p>
+            </div>
+
+            <div class="price-display">
+                Total Cost: $<span id="total-price">200</span>
+            </div>
+        </div>
+    </main>
+<script src="script.js"></script>
+</body>
+</html>

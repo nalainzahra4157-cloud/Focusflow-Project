@@ -1,0 +1,190 @@
+/* Global Styles & Fonts */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background 0.3s, color 0.3s;
+}
+
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+/* Light / Dark Mode Colors */
+body.dark-mode {
+    background-color: #1a1a2e;
+    color: #e2e8f0;
+}
+
+/* Header Design */
+header {
+    width: 100%;
+    max-width: 1000px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    margin-bottom: 40px;
+}
+
+header h1 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+#theme-toggle {
+    background-color: #0070f3;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+}
+
+#theme-toggle:hover {
+    background-color: #0051b3;
+}
+
+/* Main Landing Content */
+main {
+    text-align: center;
+    max-width: 600px;
+    padding: 0 20px;
+}
+
+main h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+    color: #111;
+}
+
+body.dark-mode main h2 {
+    color: #fff;
+}
+
+main p {
+    color: #666;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+body.dark-mode main p {
+    color: #a0aec0;
+}
+
+/* Timer Container Design */
+.timer-box {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    display: inline-block;
+    width: 100%;
+    max-width: 350px;
+}
+
+body.dark-mode .timer-box {
+    background: #16213e;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.timer-box h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+body.dark-mode .timer-box h3 {
+    color: #b2bec3;
+}
+
+#timer-display {
+    font-size: 48px;
+    font-weight: 700;
+    display: block;
+    margin-bottom: 20px;
+    color: #0070f3;
+}
+
+body.dark-mode #timer-display {
+    color: #00dfa2;
+}
+
+/* Timer Control Buttons */
+.timer-box button {
+    padding: 10px 24px;
+    font-size: 16px;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 5px;
+}
+
+#start-btn {
+    background-color: #00dfa2;
+    color: #111;
+}
+
+#start-btn:hover {
+    background-color: #00b887;
+}
+
+#pause-btn {
+    background-color: #ff0055;
+    color: white;
+}
+
+#pause-btn:hover {
+    background-color: #d60047;
+}
+/* Calculator Box Design */
+.calculator-box {
+    background: white;
+    padding: 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+    display: inline-block;
+    width: 100%;
+    max-width: 350px;
+    margin-top: 25px; /* Timer se thoda niche rakhne ke liye */
+}
+
+body.dark-mode .calculator-box {
+    background: #16213e;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+}
+
+.slider-container input {
+    width: 100%;
+    margin-bottom: 10px;
+    cursor: pointer;
+}
+
+.slider-container p {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 15px !important;
+}
+
+.price-display {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0070f3;
+    background: #e6f1fe;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+body.dark-mode .price-display {
+    color: #00dfa2;
+    background: rgba(0, 223, 162, 0.1);
+}
